@@ -391,6 +391,7 @@ The foundation every accelerator is built on.
 - [A Modern Primer on Processing in Memory](https://arxiv.org/abs/2012.03112) — Mutlu et al.'s comprehensive introduction to PIM.
 - [PRIME: A Novel PIM Architecture for Neural Network Computation](https://ieeexplore.ieee.org/document/7551380) — ReRAM-based neural network acceleration in memory.
 - [Samsung HBM-PIM (Aquabolt-XL)](https://ieeexplore.ieee.org/document/9731711) — A commercialized processing-in-memory design.
+- [Weights-As-Compute](https://github.com/adetion/Weights-As-Compute) — Open research testbed for MoE expert paging with a JEDEC-calibrated DRAM/PIM cycle-and-energy simulator and a pre-registered MXFP4 bit-serial study.
 
 ---
 
