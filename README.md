@@ -363,6 +363,7 @@ The foundation every accelerator is built on.
 - [High Bandwidth Memory (HBM) Standard](https://www.jedec.org/standards-documents/docs/jesd235a) — The JEDEC standard powering modern accelerator memory.
 - [DRAMSim3](https://github.com/umd-memsys/DRAMsim3) — A cycle-accurate DRAM simulator for architecture research.
 - [Ramulator 2.0](https://github.com/CMU-SAFARI/ramulator2) — A fast, extensible DRAM simulator for modern memory standards.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Interconnect & NoC
 
